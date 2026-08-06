@@ -8,6 +8,8 @@ My background combines practical technical troubleshooting with several years of
 
 I am currently open to Junior IT Support, Service Desk, Technical Support and entry-level Cybersecurity opportunities in Dublin.
 
+**EU citizen with full right to work in Ireland — no visa sponsorship required.**
+
 ## Practical IT Experience
 
 - Configured company PCs and supported colleagues with day-to-day hardware, software and connectivity issues.
@@ -29,7 +31,9 @@ I am currently open to Junior IT Support, Service Desk, Technical Support and en
 
 **OffSec PEN-200: Penetration Testing with Kali Linux — In Progress**
 
-My practical training covers Windows and Linux systems, networking, web application security and Active Directory environments, with a strong focus on structured enumeration, evidence-based decision-making and technical reporting.
+Alongside PEN-200, I have completed hands-on labs on TryHackMe and Hack The Box, covering network and web enumeration, credential discovery, Windows and Linux privilege escalation, and Active Directory attack paths.
+
+My practical training focuses on structured enumeration, evidence-based decision-making and clear technical reporting across Windows, Linux, networking, web application security and Active Directory environments
 
 ## Selected Lab Work
 
