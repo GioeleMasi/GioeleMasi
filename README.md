@@ -35,4 +35,5 @@ No credentials, flags or restricted course material will be published.
 ## Contact
 
 - Dublin, Ireland
-- [masi.gioele97@gmail.com](mailto:masi.gioele
+- [masi.gioele97@gmail.com]
+- I am open to Junior IT Support, Service Desk, Technical Support and entry-level Cybersecurity opportunities in Dublin.
