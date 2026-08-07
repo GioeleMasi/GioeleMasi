@@ -49,7 +49,7 @@ Combined network and web enumeration, backup-file analysis and XXE-based local f
 
 Enumerated SMB, LDAP, WinRM and MSSQL services across a multi-host domain environment, identified exposed credentials and documented privilege-escalation paths involving delegated permissions and backup privileges.
 
-Sanitized case studies and supporting technical documentation will be added to this profile as separate portfolio repositories.
+Sanitized case studies and supporting technical documentation are available [here](https://github.com/GioeleMasi/cybersecurity-lab-portfolio), to this profile as separate portfolio repositories.
 
 ## Contact
 
