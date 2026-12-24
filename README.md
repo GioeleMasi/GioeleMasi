@@ -1,6 +1,6 @@
 # Hi, I'm Gastone Gioele William Masi
 
-### Junior IT Support | Service Desk | Entry-Level Cybersecurity
+### 
 
 I am a Dublin-based IT Support professional with hands-on experience configuring workplace PCs, resolving end-user hardware, software and connectivity issues, and assisting with network racks, cabling and switches.
 
