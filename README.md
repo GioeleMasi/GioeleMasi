@@ -8,7 +8,7 @@ My focus is on local-first AI, persistent memory, model-agnostic architectures a
 
 ## Selected projects
 
-### [Vialar Core](https://github.com/GioeleMasi/vialar-core)
+### [atlas-Core](https://github.com/GioeleMasi/vialar-core)
 *Early-stage development*
 
 A personal AI system designed around persistent memory, contextual reasoning and replaceable language models. Built around the principles of privacy, autonomy and reliability.
